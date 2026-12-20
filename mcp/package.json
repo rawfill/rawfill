@@ -1,0 +1,14 @@
+{
+  "name": "rawfill-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server for Rawfill: search the Book of hosted AI models, chat with them on your own credit and look up fills with signed receipts.",
+  "keywords": ["mcp", "model-context-protocol", "rawfill", "ai", "llm", "uncensored"],
+  "homepage": "https://rawfill.xyz",
+  "license": "MIT",
+  "author": "Rawfill (https://rawfill.xyz)",
+  "bin": { "rawfill-mcp": "bin/rawfill-mcp.js" },
+  "files": ["bin", "src/core.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}

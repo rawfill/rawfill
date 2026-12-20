@@ -1,0 +1,13 @@
+{
+  "name": "rawfill-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Rawfill on the command line: run uncensored open models from Cold storage on your own Mac, or hosted models from the Book with your access key.",
+  "homepage": "https://rawfill.xyz",
+  "license": "MIT",
+  "author": "Rawfill (https://rawfill.xyz)",
+  "bin": { "rawfill": "bin/rawfill.js" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
